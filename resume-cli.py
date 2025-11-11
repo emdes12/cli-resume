@@ -1,18 +1,18 @@
 # Resume Builder
 from fpdf import FPDF
 
-# first_name = input("Enter your First Name: ")
-# surname = input("Enter your Surname: ")
-# address=input("Your Address: ")
-# phone= input("your Phone Number: ")
-# email = input('Enter your Email Address: ')
-# description=input("Profile Summary: ")
-first_name = 'Muritala'
-surname = "Alawiye"
-address= 'Agbowo Ui, Ibadan, Oyo State'
-phone= '09059084617'
-email = 'naijabayz@gmail.com'
-description= ' A nice, gentle and calm guy'
+first_name = input("Enter your First Name: ")
+surname = input("Enter your Surname: ")
+address=input("Your Address: ")
+phone= input("your Phone Number: ")
+email = input('Enter your Email Address: ')
+description=input("Profile Summary: ")
+# first_name = 'Muritala'
+# surname = "Alawiye"
+# address= 'Agbowo Ui, Ibadan, Oyo State'
+# phone= '09059084617'
+# email = 'naijabayz@gmail.com'
+# description= ' A nice, gentle and calm guy'
 work_experience=[]
 schools=[]
 skills=[]
@@ -153,7 +153,8 @@ def generate_resume():
     
     # Rendering Schools
     pdf.set_font('Arial', "B", 12)
-    pdf.cell(80, 2, 'Schols Attended:', ln=True)
+    pdf.col
+    pdf.cell(80, 2, 'Schools Attended:', ln=True)
     pdf.set_font('Arial', '', 10)
     for lst in schools:
         pdf.cell(80, 5, f'-  {lst['school_name']}', ln=True)
